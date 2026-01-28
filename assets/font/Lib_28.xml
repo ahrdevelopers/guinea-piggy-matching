@@ -1,0 +1,30 @@
+<font>
+    <info aa="1" bold="0" charset="" face="LiberationSans-Bold" italic="0" padding="1,1,1,1" size="28" smooth="1" spacing="1,1" stretchH="100" unicode="1"/>
+    <common base="25" lineHeight="28" packed="0" pages="1" scaleH="81" scaleW="81"/>
+    <pages>
+        <page file="Lib_28.png" id="0"/>
+    </pages>
+    <chars count="18">
+        <char chnl="15" height="1" id="32" page="0" width="1" x="1734" xadvance="8" xoffset="0" y="378" yoffset="0"/>
+        <char chnl="15" height="10" id="42" page="0" width="11" x="296" xadvance="11" xoffset="-1" y="1179" yoffset="6"/>
+        <char chnl="15" height="14" id="43" page="0" width="15" x="1423" xadvance="17" xoffset="0" y="1594" yoffset="9"/>
+        <char chnl="15" height="8" id="44" page="0" width="5" x="698" xadvance="8" xoffset="0" y="806" yoffset="21"/>
+        <char chnl="15" height="4" id="45" page="0" width="8" x="1638" xadvance="10" xoffset="0" y="694" yoffset="16"/>
+        <char chnl="15" height="5" id="46" page="0" width="4" x="513" xadvance="8" xoffset="1" y="635" yoffset="20"/>
+        <char chnl="15" height="21" id="47" page="0" width="8" x="1974" xadvance="8" xoffset="-1" y="599" yoffset="5"/>
+        <char chnl="15" height="20" id="48" page="0" width="14" x="677" xadvance="16" xoffset="0" y="1714" yoffset="5"/>
+        <char chnl="15" height="19" id="49" page="0" width="14" x="165" xadvance="16" xoffset="0" y="1717" yoffset="6"/>
+        <char chnl="15" height="20" id="50" page="0" width="15" x="787" xadvance="16" xoffset="-1" y="1677" yoffset="5"/>
+        <char chnl="15" height="20" id="51" page="0" width="15" x="873" xadvance="16" xoffset="-1" y="1711" yoffset="5"/>
+        <char chnl="15" height="19" id="52" page="0" width="16" x="303" xadvance="16" xoffset="-1" y="1711" yoffset="6"/>
+        <char chnl="15" height="19" id="53" page="0" width="14" x="748" xadvance="16" xoffset="0" y="1714" yoffset="6"/>
+        <char chnl="15" height="20" id="54" page="0" width="14" x="693" xadvance="16" xoffset="0" y="1714" yoffset="5"/>
+        <char chnl="15" height="19" id="55" page="0" width="14" x="1513" xadvance="16" xoffset="0" y="1716" yoffset="6"/>
+        <char chnl="15" height="20" id="56" page="0" width="15" x="1669" xadvance="16" xoffset="-1" y="1711" yoffset="5"/>
+        <char chnl="15" height="20" id="57" page="0" width="14" x="957" xadvance="16" xoffset="0" y="1257" yoffset="5"/>
+        <char chnl="15" height="15" id="120" page="0" width="15" x="767" xadvance="16" xoffset="-1" y="1461" yoffset="10"/>
+    </chars>
+    <kernings count="1">
+        <kerning amount="-2" first="49" second="49"/>
+    </kernings>
+</font>

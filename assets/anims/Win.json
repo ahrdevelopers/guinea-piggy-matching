@@ -1,0 +1,79 @@
+{
+    "entity": "Win",
+    "sprites": {
+        "WinPuzzlePiece": { "frame": "WinPuzzlePiece", "pivot": { "x": 0.5, "y": 0.5} }
+    },
+    "tree": {
+        "root": 0,
+        "nodes": {
+            "0": {
+                "name": "Win",
+                "transform": { "x": 0, "y": 0, "angle": 0, "sx": 1, "sy": 1, "alpha": 1 },
+                "sprite": null,
+                "nodes": [1]
+            },
+            "1": {
+                "name": "PuzzlePiece",
+                "transform": { "x": 0, "y": 0, "angle": 0, "sx": 1, "sy": 1, "alpha": 1 },
+                "sprite": { "frame": "WinPuzzlePiece", "z": 3, "visible": true },
+                "nodes": null
+            }
+        }
+    },
+    "anims": {
+        "WinStart": {
+            "name": "WinStart",
+            "length": 0.6666667,
+            "loop": false,
+            "events": null,
+            "timelines": {
+                "1": [
+                    { "property": "sx", "ref": false, "keys": [
+                        { "t": 0, "v": 0, "lm": 3, "rm": 4, "rt": 0 },
+                        { "t": 0.3333333, "v": 0, "lm": 0, "lt": 0, "rm": 0, "rt": 6.895901 },
+                        { "t": 0.5, "v": 1.2, "lm": 4, "lt": 0, "rm": 4, "rt": 0 },
+                        { "t": 0.6666667, "v": 1, "lm": 0, "lt": -1.86716, "rm": 3 }
+                        ]
+                    },
+                    { "property": "sy", "ref": false, "keys": [
+                        { "t": 0, "v": 0, "lm": 3, "rm": 4, "rt": 0 },
+                        { "t": 0.3333333, "v": 0, "lm": 0, "lt": 0, "rm": 0, "rt": 7.045426 },
+                        { "t": 0.5, "v": 1.2, "lm": 4, "lt": 0, "rm": 4, "rt": 0 },
+                        { "t": 0.6666667, "v": 1, "lm": 0, "lt": -1.918468, "rm": 3 }
+                        ]
+                    }
+                ]
+            }
+        },
+        "WinLoop": {
+            "name": "WinLoop",
+            "length": 4,
+            "loop": true,
+            "events": null,
+            "timelines": {
+                "1": [
+                    { "property": "angle", "ref": false, "keys": [
+                        { "t": 0, "v": 0, "lm": 3, "rm": 0, "rt": -6.776518 },
+                        { "t": 1, "v": -5, "lm": 4, "lt": 0, "rm": 4, "rt": 0 },
+                        { "t": 2, "v": 0, "lm": 0, "lt": 7.37063, "rm": 0, "rt": 7.37063 },
+                        { "t": 3, "v": 5, "lm": 4, "lt": 0, "rm": 4, "rt": 0 },
+                        { "t": 4, "v": 0, "lm": 0, "lt": -10.07321, "rm": 3 }
+                        ]
+                    },
+                    { "property": "sx", "ref": false, "keys": [
+                        { "t": 0, "v": 1, "lm": 3, "rm": 4, "rt": 0 },
+                        { "t": 1.5, "v": 1.05, "lm": 4, "lt": 0, "rm": 4, "rt": 0 },
+                        { "t": 3, "v": 1, "lm": 4, "lt": 0, "rm": 3 }
+                        ]
+                    },
+                    { "property": "sy", "ref": false, "keys": [
+                        { "t": 0, "v": 1, "lm": 3, "rm": 4, "rt": 0 },
+                        { "t": 1.5, "v": 1.05, "lm": 4, "lt": 0, "rm": 4, "rt": 0 },
+                        { "t": 3, "v": 1, "lm": 4, "lt": 0, "rm": 3 }
+                        ]
+                    }
+                ]
+            }
+        }
+    }
+}

@@ -1,0 +1,133 @@
+{
+    "entity": "PowerupsDialog",
+    "sprites": {
+        "ChestClosed": { "frame": "ChestClosed", "pivot": { "x": 0.5, "y": 1} },
+        "ChestGlow": { "frame": "ChestGlow", "pivot": { "x": 0.5, "y": 1} },
+        "ChestOpened": { "frame": "ChestOpened", "pivot": { "x": 0.5, "y": 1} }
+    },
+    "tree": {
+        "root": 0,
+        "nodes": {
+            "0": {
+                "name": "PowerupsDialog",
+                "transform": { "x": 0, "y": 0, "angle": 0, "sx": 1, "sy": 1, "alpha": 1 },
+                "sprite": null,
+                "nodes": [3]
+            },
+            "3": {
+                "name": "Chest",
+                "transform": { "x": 0, "y": 180, "angle": 0, "sx": 1, "sy": 1, "alpha": 1 },
+                "sprite": { "frame": "ChestClosed", "z": 3, "visible": true },
+                "nodes": [4]
+            },
+            "4": {
+                "name": "Glow",
+                "transform": { "x": -26, "y": -97.5, "angle": 0, "sx": 1, "sy": 1, "alpha": 1 },
+                "sprite": { "frame": "ChestGlow", "z": 4, "visible": false },
+                "nodes": null
+            }
+        }
+    },
+    "anims": {
+        "OpenChest": {
+            "name": "OpenChest",
+            "length": 1.08,
+            "loop": false,
+            "events": { "keys": [
+                    { "t": 0.84, "v": 0}
+                    ]
+                }
+            ,
+            "timelines": {
+                "3": [
+                    { "property": "sx", "ref": false, "keys": [
+                        { "t": 0, "v": 1, "lm": 3, "rm": 4, "rt": 0 },
+                        { "t": 0.3, "v": 1.1, "lm": 0, "lt": 0.9846032, "rm": 0, "rt": 0.2346075 },
+                        { "t": 0.84, "v": 1.1, "lm": 0, "lt": -0.1635668, "rm": 0, "rt": -0.4530967 },
+                        { "t": 0.92, "v": 0.9, "lm": 0, "lt": 0, "rm": 0, "rt": 0 },
+                        { "t": 1.02, "v": 1.02, "lm": 0, "lt": -0.5650222, "rm": 0, "rt": -0.5650222 },
+                        { "t": 1.08, "v": 1, "lm": 0, "lt": 0, "rm": 3 }
+                        ]
+                    },
+                    { "property": "sy", "ref": false, "keys": [
+                        { "t": 0, "v": 1, "lm": 3, "rm": 4, "rt": 0 },
+                        { "t": 0.3, "v": 0.9, "lm": 0, "lt": -0.6984259, "rm": 0, "rt": -0.1121509 },
+                        { "t": 0.84, "v": 0.9, "lm": 0, "lt": 0.04768335, "rm": 0, "rt": 0.1137045 },
+                        { "t": 0.92, "v": 1.1, "lm": 4, "lt": 0, "rm": 4, "rt": 0 },
+                        { "t": 1.02, "v": 0.98, "lm": 0, "lt": 0.6003368, "rm": 0, "rt": 0.6003368 },
+                        { "t": 1.08, "v": 1, "lm": 4, "lt": 0, "rm": 3 }
+                        ]
+                    },
+                    { "property": "sprite", "ref": true, "keys": [
+                        { "t": 0, "r": "ChestClosed" },
+                        { "t": 0.92, "r": "ChestOpened" }
+                        ]
+                    }
+                ],
+                "4": [
+                    { "property": "sx", "ref": false, "keys": [
+                        { "t": 0, "v": 0, "lm": 3, "rm": 4, "rt": 0 },
+                        { "t": 0.92, "v": 1, "lm": 4, "lt": 0, "rm": 4, "rt": 0 },
+                        { "t": 1.02, "v": 2, "lm": 4, "lt": 0, "rm": 3 }
+                        ]
+                    },
+                    { "property": "sy", "ref": false, "keys": [
+                        { "t": 0, "v": 0, "lm": 3, "rm": 4, "rt": 0 },
+                        { "t": 0.92, "v": 1, "lm": 4, "lt": 0.9803922, "rm": 4, "rt": 0.9803922 },
+                        { "t": 1.02, "v": 2, "lm": 4, "lt": 0, "rm": 3 }
+                        ]
+                    },
+                    { "property": "visible", "ref": false, "keys": [
+                        { "t": 0, "v": 0, "lm": 3, "rm": 3 },
+                        { "t": 0.92, "v": 1, "lm": 3, "rm": 3 }
+                        ]
+                    }
+                ]
+            }
+        },
+        "IdleChest": {
+            "name": "IdleChest",
+            "length": 1.333333,
+            "loop": true,
+            "events": null,
+            "timelines": {
+                "4": [
+                    { "property": "sx", "ref": false, "keys": [
+                        { "t": 0, "v": 2, "lm": 3, "rm": 0, "rt": -0.3951332 },
+                        { "t": 0.3333333, "v": 1.9, "lm": 4, "lt": 0, "rm": 4, "rt": 0 },
+                        { "t": 0.6666667, "v": 2, "lm": 0, "lt": 0.3454707, "rm": 0, "rt": 0.3454707 },
+                        { "t": 1, "v": 2.1, "lm": 4, "lt": 0, "rm": 4, "rt": 0 },
+                        { "t": 1.333333, "v": 2, "lm": 0, "lt": -0.2480137, "rm": 3 }
+                        ]
+                    },
+                    { "property": "sy", "ref": false, "keys": [
+                        { "t": 0, "v": 2, "lm": 3, "rm": 0, "rt": -0.4114775 },
+                        { "t": 0.3333333, "v": 1.9, "lm": 4, "lt": 0, "rm": 4, "rt": 0 },
+                        { "t": 0.6666667, "v": 2, "lm": 0, "lt": 0.3795168, "rm": 0, "rt": 0.3795168 },
+                        { "t": 1, "v": 2.1, "lm": 4, "lt": 0, "rm": 4, "rt": 0 },
+                        { "t": 1.333333, "v": 2, "lm": 0, "lt": -0.3572679, "rm": 3 }
+                        ]
+                    },
+                    { "property": "visible", "ref": false, "keys": [
+                        { "t": 0, "v": 1, "lm": 3, "rm": 3 }
+                        ]
+                    }
+                ],
+                "3": [
+                    { "property": "sprite", "ref": true, "keys": [
+                        { "t": 0, "r": "ChestOpened" }
+                        ]
+                    }
+                ]
+            }
+        },
+        "ClosedChest": {
+            "name": "ClosedChest",
+            "length": 1,
+            "loop": true,
+            "events": null,
+            "timelines": {
+            }
+        }
+    }
+}

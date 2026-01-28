@@ -1,0 +1,110 @@
+{"frames": [
+{
+	"filename": "LoadingBg",
+	"frame": {"x":501,"y":764,"w":430,"h":53},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":0,"w":430,"h":53},
+	"sourceSize": {"w":430,"h":53}
+},
+{
+	"filename": "LoadingFg",
+	"frame": {"x":501,"y":819,"w":420,"h":43},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":5,"y":5,"w":420,"h":43},
+	"sourceSize": {"w":430,"h":53}
+},
+{
+	"filename": "Hand01",
+	"frame": {"x":329,"y":714,"w":170,"h":183},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":191,"y":196,"w":170,"h":183},
+	"sourceSize": {"w":364,"h":381}
+},
+{
+	"filename": "Hand02",
+	"frame": {"x":329,"y":714,"w":170,"h":183},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":178,"y":185,"w":170,"h":183},
+	"sourceSize": {"w":364,"h":381}
+},
+{
+	"filename": "Hand03",
+	"frame": {"x":329,"y":714,"w":170,"h":183},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":166,"y":174,"w":170,"h":183},
+	"sourceSize": {"w":364,"h":381}
+},
+{
+	"filename": "Hand04",
+	"frame": {"x":699,"y":547,"w":198,"h":215},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":127,"y":131,"w":198,"h":215},
+	"sourceSize": {"w":364,"h":381}
+},
+{
+	"filename": "Hand05",
+	"frame": {"x":702,"y":295,"w":233,"h":250},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":94,"y":98,"w":233,"h":250},
+	"sourceSize": {"w":364,"h":381}
+},
+{
+	"filename": "Hand06",
+	"frame": {"x":702,"y":1,"w":275,"h":292},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":56,"y":60,"w":275,"h":292},
+	"sourceSize": {"w":364,"h":381}
+},
+{
+	"filename": "Hand07",
+	"frame": {"x":1,"y":372,"w":326,"h":342},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":10,"y":14,"w":326,"h":342},
+	"sourceSize": {"w":364,"h":381}
+},
+{
+	"filename": "Hand08",
+	"frame": {"x":358,"y":1,"w":342,"h":356},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":2,"y":5,"w":342,"h":356},
+	"sourceSize": {"w":364,"h":381}
+},
+{
+	"filename": "Hand09",
+	"frame": {"x":358,"y":359,"w":339,"h":353},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":10,"y":14,"w":339,"h":353},
+	"sourceSize": {"w":364,"h":381}
+},
+{
+	"filename": "Hand10",
+	"frame": {"x":1,"y":1,"w":355,"h":369},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":2,"y":5,"w":355,"h":369},
+	"sourceSize": {"w":364,"h":381}
+},
+{
+	"filename": "Hand11",
+	"frame": {"x":329,"y":714,"w":170,"h":183},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":191,"y":196,"w":170,"h":183},
+	"sourceSize": {"w":364,"h":381}
+}
+],
+"meta": {
+	"app": "Spritor"
+}
+}

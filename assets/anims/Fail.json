@@ -1,0 +1,153 @@
+{
+    "entity": "ScreenFail",
+    "sprites": {
+        "FailTilePiece01": { "frame": "FailTilePiece01", "pivot": { "x": 0.5, "y": 0.5} },
+        "FailTilePiece02": { "frame": "FailTilePiece02", "pivot": { "x": 0.5, "y": 0.5} },
+        "FailTilePiece03": { "frame": "FailTilePiece03", "pivot": { "x": 0.5, "y": 0.5} },
+        "FailTilePiece04": { "frame": "FailTilePiece04", "pivot": { "x": 0.5, "y": 0.5} },
+        "FailTileWhole": { "frame": "FailTileWhole", "pivot": { "x": 0.5, "y": 0.5} }
+    },
+    "tree": {
+        "root": 1,
+        "nodes": {
+            "1": {
+                "name": "FailPices",
+                "transform": { "x": 0, "y": 0, "angle": 0, "sx": 1, "sy": 1, "alpha": 1 },
+                "sprite": null,
+                "nodes": [2, 3, 4, 5]
+            },
+            "2": {
+                "name": "FailPiece01",
+                "transform": { "x": 0, "y": 0, "angle": 0, "sx": 1, "sy": 1, "alpha": 1 },
+                "sprite": { "frame": "FailTileWhole", "z": 7, "visible": true },
+                "nodes": null
+            },
+            "3": {
+                "name": "FailPiece02",
+                "transform": { "x": 0, "y": 0, "angle": 0, "sx": 1, "sy": 1, "alpha": 1 },
+                "sprite": { "frame": "FailTilePiece02", "z": 8, "visible": false },
+                "nodes": null
+            },
+            "4": {
+                "name": "FailPiece03",
+                "transform": { "x": 0, "y": 0, "angle": 0, "sx": 1, "sy": 1, "alpha": 1 },
+                "sprite": { "frame": "FailTilePiece03", "z": 9, "visible": false },
+                "nodes": null
+            },
+            "5": {
+                "name": "FailPiece04",
+                "transform": { "x": 0, "y": 0, "angle": 0, "sx": 1, "sy": 1, "alpha": 1 },
+                "sprite": { "frame": "FailTilePiece04", "z": 10, "visible": false },
+                "nodes": null
+            }
+        }
+    },
+    "anims": {
+        "FailStart": {
+            "name": "FailStart",
+            "length": 0.3666667,
+            "loop": false,
+            "events": null,
+            "timelines": {
+                "2": [
+                    { "property": "x", "ref": false, "keys": [
+                        { "t": 0, "v": 0, "lm": 3, "rm": 4, "rt": 0 },
+                        { "t": 0.2666667, "v": -18, "lm": 4, "lt": 0, "rm": 3 }
+                        ]
+                    },
+                    { "property": "y", "ref": false, "keys": [
+                        { "t": 0, "v": 0, "lm": 3, "rm": 4, "rt": 0 },
+                        { "t": 0.2666667, "v": -39, "lm": 4, "lt": 0, "rm": 3 }
+                        ]
+                    },
+                    { "property": "angle", "ref": false, "keys": [
+                        { "t": 0, "v": 0, "lm": 3, "rm": 4, "rt": 0 },
+                        { "t": 0.2666667, "v": -11.556, "lm": 4, "lt": 0, "rm": 3 }
+                        ]
+                    },
+                    { "property": "sprite", "ref": true, "keys": [
+                        { "t": 0, "r": "FailTilePiece01" }
+                        ]
+                    }
+                ],
+                "3": [
+                    { "property": "y", "ref": false, "keys": [
+                        { "t": 0, "v": 0, "lm": 3, "rm": 4, "rt": 0 },
+                        { "t": 0.3, "v": 37, "lm": 4, "lt": 0, "rm": 3 }
+                        ]
+                    },
+                    { "property": "x", "ref": false, "keys": [
+                        { "t": 0, "v": 0, "lm": 3, "rm": 4, "rt": 0 },
+                        { "t": 0.3, "v": -36, "lm": 4, "lt": 0, "rm": 3 }
+                        ]
+                    },
+                    { "property": "angle", "ref": false, "keys": [
+                        { "t": 0, "v": 0, "lm": 3, "rm": 4, "rt": 0 },
+                        { "t": 0.3, "v": -11.454, "lm": 4, "lt": 0, "rm": 3 }
+                        ]
+                    },
+                    { "property": "visible", "ref": false, "keys": [
+                        { "t": 0, "v": 1, "lm": 3, "rm": 3 }
+                        ]
+                    }
+                ],
+                "5": [
+                    { "property": "y", "ref": false, "keys": [
+                        { "t": 0, "v": 0, "lm": 3, "rm": 4, "rt": 0 },
+                        { "t": 0.3333333, "v": 43, "lm": 4, "lt": 0, "rm": 3 }
+                        ]
+                    },
+                    { "property": "x", "ref": false, "keys": [
+                        { "t": 0, "v": 0, "lm": 3, "rm": 4, "rt": 0 },
+                        { "t": 0.3333333, "v": 28, "lm": 4, "lt": 0, "rm": 3 }
+                        ]
+                    },
+                    { "property": "angle", "ref": false, "keys": [
+                        { "t": 0, "v": 0, "lm": 3, "rm": 4, "rt": 0 },
+                        { "t": 0.3333333, "v": -25.586, "lm": 4, "lt": 0, "rm": 3 }
+                        ]
+                    },
+                    { "property": "visible", "ref": false, "keys": [
+                        { "t": 0, "v": 1, "lm": 3, "rm": 3 }
+                        ]
+                    }
+                ],
+                "4": [
+                    { "property": "x", "ref": false, "keys": [
+                        { "t": 0, "v": 0, "lm": 3, "rm": 4, "rt": 0 },
+                        { "t": 0.3666667, "v": 52, "lm": 4, "lt": 0, "rm": 3 }
+                        ]
+                    },
+                    { "property": "y", "ref": false, "keys": [
+                        { "t": 0, "v": 0, "lm": 3, "rm": 4, "rt": 0 },
+                        { "t": 0.3666667, "v": -46, "lm": 4, "lt": 0, "rm": 3 }
+                        ]
+                    },
+                    { "property": "angle", "ref": false, "keys": [
+                        { "t": 0, "v": 0, "lm": 3, "rm": 4, "rt": 0 },
+                        { "t": 0.3666667, "v": 10.857, "lm": 4, "lt": 0, "rm": 3 }
+                        ]
+                    },
+                    { "property": "visible", "ref": false, "keys": [
+                        { "t": 0, "v": 1, "lm": 3, "rm": 3 }
+                        ]
+                    }
+                ]
+            }
+        },
+        "FailPreStart": {
+            "name": "FailPreStart",
+            "length": 0.01666667,
+            "loop": true,
+            "events": null,
+            "timelines": {
+                "2": [
+                    { "property": "sprite", "ref": true, "keys": [
+                        { "t": 0, "r": "FailTileWhole" }
+                        ]
+                    }
+                ]
+            }
+        }
+    }
+}

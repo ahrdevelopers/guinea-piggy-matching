@@ -1,0 +1,158 @@
+{
+  "resources": [
+    "sound\\Sfx.ogg",
+    "sound\\Sfx.m4a"
+  ],
+  "spritemap": {
+    "AddCoinsEffect": {
+      "start": 0,
+      "end": 0.6532199546485261,
+      "loop": false
+    },
+    "ChestExpand": {
+      "start": 2,
+      "end": 2.5215419501133787,
+      "loop": false
+    },
+    "ChestUnlock": {
+      "start": 4,
+      "end": 6.504353741496599,
+      "loop": false
+    },
+    "Click": {
+      "start": 8,
+      "end": 8.11578231292517,
+      "loop": false
+    },
+    "CoinsTick": {
+      "start": 10,
+      "end": 10.12061224489796,
+      "loop": false
+    },
+    "ProgressComplete": {
+      "start": 12,
+      "end": 14.102471655328799,
+      "loop": false
+    },
+    "PwrBack": {
+      "start": 16,
+      "end": 16.068684807256236,
+      "loop": false
+    },
+    "PwrMatchBuzz": {
+      "start": 18,
+      "end": 19.000340136054422,
+      "loop": false
+    },
+    "PwrMatchSpark": {
+      "start": 21,
+      "end": 21.612721088435375,
+      "loop": false
+    },
+    "PwrReturnThree": {
+      "start": 23,
+      "end": 23.508390022675737,
+      "loop": false
+    },
+    "PwrShuffleIn": {
+      "start": 25,
+      "end": 25.25265306122449,
+      "loop": false
+    },
+    "PwrShuffleOut": {
+      "start": 27,
+      "end": 27.243514739229024,
+      "loop": false
+    },
+    "PwrShuffleProcess": {
+      "start": 29,
+      "end": 29.47984126984127,
+      "loop": false
+    },
+    "PwrSlot": {
+      "start": 31,
+      "end": 31.95122448979592,
+      "loop": false
+    },
+    "ResultLoss": {
+      "start": 33,
+      "end": 37.78249433106576,
+      "loop": false
+    },
+    "ResultWin": {
+      "start": 39,
+      "end": 43.800589569161,
+      "loop": false
+    },
+    "RevealImageEffect": {
+      "start": 45,
+      "end": 51.145759637188206,
+      "loop": false
+    },
+    "RevealImagePiece": {
+      "start": 53,
+      "end": 53.45718820861678,
+      "loop": false
+    },
+    "RevealImageTick": {
+      "start": 55,
+      "end": 55.03113378684807,
+      "loop": false
+    },
+    "SlotsFull": {
+      "start": 57,
+      "end": 58.16308390022676,
+      "loop": false
+    },
+    "ThemeUnlock": {
+      "start": 60,
+      "end": 62.11480725623583,
+      "loop": false
+    },
+    "TileClick": {
+      "start": 64,
+      "end": 64.02981859410431,
+      "loop": false
+    },
+    "TileLanded": {
+      "start": 66,
+      "end": 66.16188208616781,
+      "loop": false
+    },
+    "TileMatch1": {
+      "start": 68,
+      "end": 69.2371201814059,
+      "loop": false
+    },
+    "TileMatch2": {
+      "start": 71,
+      "end": 72.20913832199547,
+      "loop": false
+    },
+    "TileMatch3": {
+      "start": 74,
+      "end": 75.19160997732426,
+      "loop": false
+    },
+    "TileMatch4": {
+      "start": 77,
+      "end": 78.16560090702947,
+      "loop": false
+    },
+    "TileMatch5": {
+      "start": 80,
+      "end": 81.20668934240362,
+      "loop": false
+    },
+    "TileSwoosh": {
+      "start": 83,
+      "end": 83.15818594104309,
+      "loop": false
+    },
+    "ToggleSwitch": {
+      "start": 85,
+      "end": 85.06439909297052,
+      "loop": false
+    }
+  }
+}

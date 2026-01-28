@@ -1,0 +1,46 @@
+{"frames": [
+{
+	"filename": "Logo_Guinea",
+	"frame": {"x":1,"y":1,"w":506,"h":120},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":6,"y":8,"w":506,"h":120},
+	"sourceSize": {"w":512,"h":128}
+},
+{
+	"filename": "Logo_JA_A",
+	"frame": {"x":1,"y":123,"w":439,"h":123},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":0,"w":439,"h":123},
+	"sourceSize": {"w":439,"h":124}
+},
+{
+	"filename": "Logo_Piggy",
+	"frame": {"x":1,"y":248,"w":396,"h":120},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":6,"y":8,"w":396,"h":120},
+	"sourceSize": {"w":402,"h":128}
+},
+{
+	"filename": "Title_Match",
+	"frame": {"x":1,"y":370,"w":263,"h":70},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":3,"y":10,"w":263,"h":70},
+	"sourceSize": {"w":266,"h":80}
+},
+{
+	"filename": "Title_Match_JA_A",
+	"frame": {"x":266,"y":370,"w":213,"h":56},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":0,"w":213,"h":56},
+	"sourceSize": {"w":213,"h":56}
+}
+],
+"meta": {
+	"app": "Spritor"
+}
+}
